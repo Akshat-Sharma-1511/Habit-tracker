@@ -1,0 +1,4 @@
+# Backend Python dependencies
+fastapi
+uvicorn
+
