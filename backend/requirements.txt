@@ -4,4 +4,13 @@ uvicorn
 sqlalchemy
 psycopg[binary]
 pydantic-settings
+alembic
+email-validator
+pwdlib[argon2]
+pyjwt
+python-multipart
+tzdata
+pytest
+pytest-cov
+httpx
 
