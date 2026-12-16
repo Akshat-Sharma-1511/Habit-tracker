@@ -3,8 +3,13 @@ from sqlalchemy import text
 from sqlalchemy.orm import Session
 
 from app.database import get_db
+from app.routers import auth, check_ins, habits
 
 app = FastAPI(title="Smart Habit Tracker API")
+
+app.include_router(auth.router)
+app.include_router(habits.router)
+app.include_router(check_ins.router)
 
 
 @app.get("/health")
