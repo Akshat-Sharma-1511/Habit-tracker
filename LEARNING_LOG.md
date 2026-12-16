@@ -11,3 +11,7 @@ A simple record of what I learned at each step of building **Smart Habit Tracker
 - **Step 7 — Run Postgres and connect to it:** Started a PostgreSQL database inside a Docker container, created the `habit_tracker` database, ran a test SQL query with `psql`, and saved the database connection string in an untracked `.env` file.
 - **Step 8 — SQL warm-up:** Practiced the 5 core SQL building blocks (`SELECT`, `WHERE`, `ORDER BY`, `GROUP BY`, and `JOIN`) using sample `habits` and `check_ins` tables in Postgres.
 - **Step 9 — Phase 0 wrap-up:** Verified the full foundation works end-to-end (Git + GitHub, virtual environment, FastAPI `/health` endpoint, Dockerized Postgres, and `.env` protection).
+
+## Phase 1: Backend Core
+
+- **Step 1 — Backend structure:** Organized `backend/app/` into clear layers (`config`, `database`, `models`, `schemas`, `routers`, `services`) plus `backend/tests/`, and learned how `__init__.py` turns a folder into an importable Python package.
