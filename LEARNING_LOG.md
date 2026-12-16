@@ -15,3 +15,5 @@ A simple record of what I learned at each step of building **Smart Habit Tracker
 ## Phase 1: Backend Core
 
 - **Step 1 — Backend structure:** Organized `backend/app/` into clear layers (`config`, `database`, `models`, `schemas`, `routers`, `services`) plus `backend/tests/`, and learned how `__init__.py` turns a folder into an importable Python package.
+- **Step 2 — Database connection:** Learned what an ORM (SQLAlchemy) and a database session are, loaded `DATABASE_URL` safely from `.env` via `pydantic-settings`, and built the `get_db` dependency to open/close sessions per request and verify Postgres connectivity.
+- **Step 3 — Models:** Learned the difference between a SQLAlchemy model (Python blueprint) and a Postgres table (actual stored data), and defined `User`, `Habit`, and `CheckIn` with relationships, indexes, foreign keys, and a unique `(habit_id, date)` constraint.
